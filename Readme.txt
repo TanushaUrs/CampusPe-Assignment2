@@ -1,4 +1,4 @@
-Name: Tanusha Urs MS  
+Name: Tanusha Urs M  
 Assignment: Python Basics Assignment (Modules 1–6)  
 Total Questions Attempted: 20/20  
 
